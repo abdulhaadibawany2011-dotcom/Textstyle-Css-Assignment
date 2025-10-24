@@ -1,0 +1,42 @@
+.bg{
+    background-color: aqua;
+}
+
+.h1{
+    text-align: center;
+    text-shadow: 5px 5px 8px 
+}
+ 
+.h2{
+    color: blue;
+    text-shadow: 5px 5px 8px
+}
+
+.p1::first-letter{
+    font-size: 500%;
+    font-style: italic;
+    font-weight: bolder;   
+    text-transform: capitalize;
+    color: #004d40;
+}
+
+.play{
+     color: red;
+    text-shadow: 5px 5px 8px
+}
+
+.game::first-letter{
+       font-size: 500%;
+    font-style: italic;
+    font-weight: bolder;   
+    text-transform: capitalize;
+    color: #004d40;
+}
+
+.game::first-line{
+           font-size: 150%;
+    font-style: italic;
+    font-weight: bolder;   
+    text-transform: capitalize;
+}
+
